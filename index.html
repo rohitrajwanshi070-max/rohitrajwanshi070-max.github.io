@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rohit Kumar | Electrical Engineer, Web & Data</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="#home" class="logo">Rohit Kumar</a>
+    <button id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div>
+        <h1>Rohit Kumar</h1>
+        <p class="role">Electrical engineer who builds for the web and works with data.</p>
+        <ul class="wire">
+          <li>Electrical</li><li>Web</li><li>Data</li>
+        </ul>
+        <div class="actions">
+          <a class="btn" href="#projects">View projects</a>
+          <a class="btn outline" href="#contact">Contact me</a>
+        </div>
+      </div>
+      <img src="profile.jpg" alt="Rohit Kumar in a black suit">
+    </section>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p class="lead">I completed my B.Tech in Electrical Engineering at Adwaita Mission Institute of Technology, under Bihar Engineering University (BEU). I enjoy solving practical problems, from power systems to dashboards.</p>
+      <dl class="facts">
+        <div><dt>Degree</dt><dd>B.Tech, Electrical Engineering</dd></div>
+        <div><dt>University</dt><dd>BEU, Patna</dd></div>
+        <div><dt>Current CGPA</dt><dd>7.13</dd></div>
+      </dl>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="tabs">
+        <button class="active" data-filter="all">All</button>
+        <button data-filter="ee">Electrical</button>
+        <button data-filter="web">Web</button>
+        <button data-filter="data">Data</button>
+      </div>
+      <ul class="chips">
+        <li data-cat="ee">AutoCAD</li>
+        <li data-cat="ee">Power distribution</li>
+        <li data-cat="ee">Substation engineering</li>
+        <li data-cat="ee">Control panels</li>
+        <li data-cat="ee">Electrical design</li>
+        <li data-cat="web">HTML5</li>
+        <li data-cat="web">CSS3</li>
+        <li data-cat="web">JavaScript</li>
+        <li data-cat="web">React</li>
+        <li data-cat="data">Excel</li>
+        <li data-cat="data">SQL (PostgreSQL)</li>
+        <li data-cat="data">Power BI</li>
+        <li data-cat="data">Python</li>
+      </ul>
+    </section>
+
+    <section id="experience">
+      <h2>Industrial experience</h2>
+      <div class="grid">
+        <article>
+          <h3>Adani Power Jharkhand Limited</h3>
+          <p class="meta">Godda Thermal Power Plant</p>
+          <p>Thermal power station monitoring and distribution systems.</p>
+        </article>
+        <article>
+          <h3>Chittor Polyfab Pvt. Ltd.</h3>
+          <p>Industrial automation and PLC systems.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Data projects</h2>
+      <div class="grid">
+        <article><span>In progress</span><h3>E-commerce analysis</h3><p>Orders, customers and revenue trends.</p><p class="meta">SQL, Power BI</p></article>
+        <article><span>Planned</span><h3>Retail sales analysis</h3><p>Top products, cities and monthly sales.</p><p class="meta">Excel, SQL</p></article>
+        <article><span>Planned</span><h3>HR analytics</h3><p>Attrition, headcount and salary patterns.</p><p class="meta">Excel, Power BI</p></article>
+        <article><span>Planned</span><h3>Customer retention</h3><p>Repeat buyers and cohort behaviour.</p><p class="meta">SQL, Python</p></article>
+        <article><span>Planned</span><h3>Business performance</h3><p>Profit, growth and key business metrics.</p><p class="meta">SQL, Python, Power BI</p></article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Get in touch</h2>
+      <div class="contact">
+        <ul>
+          <li><a href="mailto:rohitrajwanshi070@gmail.com">rohitrajwanshi070@gmail.com</a></li>
+          <li><a href="tel:+916204277691">+91 62042 77691</a></li>
+          <li><a href="https://www.linkedin.com/in/rohit-rajwanshi" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/rohitrajwanshi070-max" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+        <form id="form">
+          <label>Your name<input name="name" required></label>
+          <label>Message<textarea name="message" rows="4" required></textarea></label>
+          <button class="btn">Open email app</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Rohit Kumar</footer>
+  <script src="script.js"></script>
+</body>
+</html>
